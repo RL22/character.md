@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/character.md/docs/_next/static/css/01abcb4e020995ca.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/character.md/docs/_next/static/chunks/webpack-327dfbd6c10397f4.js"/><script src="/character.md/docs/_next/static/chunks/fd9d1056-749e5812300142af.js" async=""></script><script src="/character.md/docs/_next/static/chunks/117-3dcdc7f3f67c99f3.js" async=""></script><script src="/character.md/docs/_next/static/chunks/main-app-74f0ed03f1218b1f.js" async=""></script><script src="/character.md/docs/_next/static/chunks/972-7e24b50677a3689b.js" async=""></script><script src="/character.md/docs/_next/static/chunks/app/page-a21f4712e4f62b87.js" async=""></script><title>Character.md</title><meta name="description" content="A cross-agent skill kit for creating consistent photorealistic AI characters"/><script src="/character.md/docs/_next/static/chunks/polyfills-42372ed130431b0a.js" noModule=""></script></head><body><nav><div class="container"><strong>Character.md</strong><div><a href="/character.md/docs/">README</a><a href="/character.md/docs/agents/">AGENTS</a><a href="/character.md/docs/character/">Character.md</a></div></div></nav><div class="container"><article><h1>Character.md</h1>
+<p>A cross-agent skill kit for creating consistent photorealistic AI characters.</p>
+<p>Character.md helps an agent turn uploaded reference images into a reusable character identity, approve an anchor headshot, approve a multi-angle identity sheet, and then generate either a professional headshot or a 4-tile lifestyle image with less character drift.</p>
+<p>Project page: <a href="https://rl22.github.io/character.md/">Character.md on GitHub Pages</a></p>
+<p>The core package lives here:</p>
+<pre><code class="language-txt">skills/character-md/
+</code></pre>
+<h2>Use It</h2>
+<p>If your agent supports skills, invoke:</p>
+<pre><code class="language-txt">/character create
+</code></pre>
+<p>The skill can also handle:</p>
+<pre><code class="language-txt">/character map-face
+/character anchor
+/character sheet
+/character headshot
+/character lifestyle
+/character diagnose
+</code></pre>
+<p>For manual use, start with <code>skills/character-md/references/getting-started.md</code>.</p>
+<h2>Source Of Truth</h2>
+<ul>
+<li>Uploaded reference images are the original identity truth.</li>
+<li>The approved anchor headshot is the quality anchor.</li>
+<li>The approved identity sheet is the visual source of truth.</li>
+<li><code>character.md</code> is the reusable text source of truth.</li>
+<li>Style references affect wardrobe, color, texture, and vibe only.</li>
+</ul>
+<h2>Repo Layout</h2>
+<pre><code class="language-txt">character-md/
+├── README.md
+├── AGENTS.md
+├── CLAUDE.md
+├── character.md
+├── CONTRIBUTING.md
+├── LICENSE
+└── skills/
+    └── character-md/
+        ├── SKILL.md
+        ├── agents/
+        │   └── openai.yaml
+        ├── assets/
+        └── references/
+</code></pre>
+<h2>Agent Compatibility</h2>
+<ul>
+<li>Codex uses <code>skills/character-md/SKILL.md</code>.</li>
+<li>OpenCode and other compatible agents use <code>AGENTS.md</code>.</li>
+<li>Claude Code uses <code>CLAUDE.md</code>, which imports <code>AGENTS.md</code>.</li>
+</ul>
+<p>This repo is intentionally skill-first, not plugin-first. There are no local scripts, Python dependencies, landmark detection models, MediaPipe setup, or OpenCV setup in v1.</p>
+<h2>License</h2>
+<p>MIT.</p>
+</article></div><script src="/character.md/docs/_next/static/chunks/webpack-327dfbd6c10397f4.js" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0]);self.__next_f.push([2,null])</script><script>self.__next_f.push([1,"1:HL[\"/character.md/docs/_next/static/css/01abcb4e020995ca.css\",\"style\"]\n"])</script><script>self.__next_f.push([1,"2:I[2846,[],\"\"]\n5:I[4707,[],\"\"]\n6:I[6423,[],\"\"]\n8:I[1060,[],\"\"]\n9:[]\n0:[\"$\",\"$L2\",null,{\"buildId\":\"4yzkqfNARecQUiukidCRm\",\"assetPrefix\":\"/character.md/docs\",\"urlParts\":[\"\",\"\"],\"initialTree\":[\"\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],\"initialSeedData\":[\"\",{\"children\":[\"__PAGE__\",{},[[\"$L3\",\"$L4\",null],null],null]},[[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/character.md/docs/_next/static/css/01abcb4e020995ca.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"children\":[\"$\",\"body\",null,{\"children\":[\"$\",\"$L5\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L6\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":\"404\"}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],\"notFoundStyles\":[]}]}]}]],null],null],\"couldBeIntercepted\":false,\"initialHead\":[null,\"$L7\"],\"globalErrorComponent\":\"$8\",\"missingSlots\":\"$W9\"}]\n"])</script><script>self.__next_f.push([1,"a:I[2972,[\"972\",\"static/chunks/972-7e24b50677a3689b.js\",\"931\",\"static/chunks/app/page-a21f4712e4f62b87.js\"],\"\"]\nb:T8d1,"])</script><script>self.__next_f.push([1,"\u003ch1\u003eCharacter.md\u003c/h1\u003e\n\u003cp\u003eA cross-agent skill kit for creating consistent photorealistic AI characters.\u003c/p\u003e\n\u003cp\u003eCharacter.md helps an agent turn uploaded reference images into a reusable character identity, approve an anchor headshot, approve a multi-angle identity sheet, and then generate either a professional headshot or a 4-tile lifestyle image with less character drift.\u003c/p\u003e\n\u003cp\u003eProject page: \u003ca href=\"https://rl22.github.io/character.md/\"\u003eCharacter.md on GitHub Pages\u003c/a\u003e\u003c/p\u003e\n\u003cp\u003eThe core package lives here:\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003eskills/character-md/\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch2\u003eUse It\u003c/h2\u003e\n\u003cp\u003eIf your agent supports skills, invoke:\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003e/character create\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eThe skill can also handle:\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003e/character map-face\n/character anchor\n/character sheet\n/character headshot\n/character lifestyle\n/character diagnose\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eFor manual use, start with \u003ccode\u003eskills/character-md/references/getting-started.md\u003c/code\u003e.\u003c/p\u003e\n\u003ch2\u003eSource Of Truth\u003c/h2\u003e\n\u003cul\u003e\n\u003cli\u003eUploaded reference images are the original identity truth.\u003c/li\u003e\n\u003cli\u003eThe approved anchor headshot is the quality anchor.\u003c/li\u003e\n\u003cli\u003eThe approved identity sheet is the visual source of truth.\u003c/li\u003e\n\u003cli\u003e\u003ccode\u003echaracter.md\u003c/code\u003e is the reusable text source of truth.\u003c/li\u003e\n\u003cli\u003eStyle references affect wardrobe, color, texture, and vibe only.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2\u003eRepo Layout\u003c/h2\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003echaracter-md/\n├── README.md\n├── AGENTS.md\n├── CLAUDE.md\n├── character.md\n├── CONTRIBUTING.md\n├── LICENSE\n└── skills/\n    └── character-md/\n        ├── SKILL.md\n        ├── agents/\n        │   └── openai.yaml\n        ├── assets/\n        └── references/\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch2\u003eAgent Compatibility\u003c/h2\u003e\n\u003cul\u003e\n\u003cli\u003eCodex uses \u003ccode\u003eskills/character-md/SKILL.md\u003c/code\u003e.\u003c/li\u003e\n\u003cli\u003eOpenCode and other compatible agents use \u003ccode\u003eAGENTS.md\u003c/code\u003e.\u003c/li\u003e\n\u003cli\u003eClaude Code uses \u003ccode\u003eCLAUDE.md\u003c/code\u003e, which imports \u003ccode\u003eAGENTS.md\u003c/code\u003e.\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eThis repo is intentionally skill-first, not plugin-first. There are no local scripts, Python dependencies, landmark detection models, MediaPipe setup, or OpenCV setup in v1.\u003c/p\u003e\n\u003ch2\u003eLicense\u003c/h2\u003e\n\u003cp\u003eMIT.\u003c/p\u003e\n"])</script><script>self.__next_f.push([1,"4:[[\"$\",\"nav\",null,{\"children\":[\"$\",\"div\",null,{\"className\":\"container\",\"children\":[[\"$\",\"strong\",null,{\"children\":\"Character.md\"}],[\"$\",\"div\",null,{\"children\":[[\"$\",\"$La\",\"/\",{\"href\":\"/\",\"children\":\"README\"}],[\"$\",\"$La\",\"/agents\",{\"href\":\"/agents\",\"children\":\"AGENTS\"}],[\"$\",\"$La\",\"/character\",{\"href\":\"/character\",\"children\":\"Character.md\"}]]}]]}]}],[\"$\",\"div\",null,{\"className\":\"container\",\"children\":[\"$\",\"article\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$b\"}}]}]]\n7:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"1\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"2\",{\"children\":\"Character.md\"}],[\"$\",\"meta\",\"3\",{\"name\":\"description\",\"content\":\"A cross-agent skill kit for creating consistent photorealistic AI characters\"}]]\n3:null\n"])</script></body></html>

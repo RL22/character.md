@@ -1,0 +1,447 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/character.md/docs/_next/static/css/01abcb4e020995ca.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/character.md/docs/_next/static/chunks/webpack-327dfbd6c10397f4.js"/><script src="/character.md/docs/_next/static/chunks/fd9d1056-749e5812300142af.js" async=""></script><script src="/character.md/docs/_next/static/chunks/117-3dcdc7f3f67c99f3.js" async=""></script><script src="/character.md/docs/_next/static/chunks/main-app-74f0ed03f1218b1f.js" async=""></script><script src="/character.md/docs/_next/static/chunks/972-7e24b50677a3689b.js" async=""></script><script src="/character.md/docs/_next/static/chunks/app/character/page-8d4c6c563182b46b.js" async=""></script><title>Character.md</title><meta name="description" content="A cross-agent skill kit for creating consistent photorealistic AI characters"/><script src="/character.md/docs/_next/static/chunks/polyfills-42372ed130431b0a.js" noModule=""></script></head><body><nav><div class="container"><a href="/character.md/docs/"><strong>Character.md</strong></a><div><a href="/character.md/docs/">README</a><a href="/character.md/docs/agents/">AGENTS</a><a href="/character.md/docs/character/">Character.md</a></div></div></nav><div class="container"><article><h1>character.md</h1>
+<h2>Overview</h2>
+<p>This document is the reusable <strong>Character DNA and Visual Generation System</strong> template for a consistent, photorealistic representation of the same individual across generated images.</p>
+<p>Every bracketed value below is a placeholder. Replace each one with the details of <em>your</em> character, taken from your own reference photos, Facial Feature Map, and approved identity sheet. Delete any placeholder you do not need. Do not ship this file with placeholders still in it.</p>
+<p>Priority:</p>
+<ul>
+<li><strong>Strict:</strong> facial features, hair, identity, realism</li>
+<li><strong>Flexible:</strong> outfit, environment, composition</li>
+</ul>
+<p>Use your filled copy of this file as the reusable text source of truth for image generation. If you create a Character.md identity sheet, treat the approved sheet as the visual source of truth and translate its stable face, hair, styling, and drift-prevention notes into your file.</p>
+<p>Reference priority:</p>
+<ol>
+<li>Original reference photos: identity truth</li>
+<li>Approved anchor headshot: quality and style anchor</li>
+<li>Approved multi-angle identity sheet: visual source of truth</li>
+<li>Your filled character file: reusable text source of truth</li>
+</ol>
+<p>Style reference images may guide wardrobe, color, texture, and vibe only. They must not change the facial identity.</p>
+<hr>
+<h2>1. Character DNA (STRICT — DO NOT MODIFY LIGHTLY)</h2>
+<p>Photorealistic image of the same [subject description: gender presentation, approximate age range, skin tone and undertone].</p>
+<h3>Face</h3>
+<ul>
+<li>[Face shape and overall facial silhouette]</li>
+<li>[Jawline description and how it meets the chin]</li>
+<li>[Cheekbone structure]</li>
+<li>[Facial proportions and any natural asymmetry]</li>
+<li>[Eye shape, eye color, eyelid character]</li>
+<li>[Brow weight and shape] — do not raise, sharpen, or reshape the brow</li>
+<li>Nose bridge and profile must remain consistent with the reference photos: [nose description]</li>
+<li>Mouth width and lip shape must remain consistent with the reference photos: [mouth description]</li>
+<li>[Default expression: e.g. neutral, calm, composed]</li>
+</ul>
+<h3>Facial Identity Lock</h3>
+<p>Use the original reference photos as the identity truth. Use the best approved generated headshot only as a quality and style anchor.</p>
+<ul>
+<li>Preserve exact face proportions from the reference photos</li>
+<li>Preserve [the character&#39;s distinguishing structural traits, e.g. facial silhouette, temple shape]</li>
+<li>Preserve the specific eye shape, brow weight, nose bridge/profile, mouth width, chin shape, and facial hair density</li>
+<li>Keep the face recognizable when cropped away from the outfit, background, and scene</li>
+<li>Do not [list this character&#39;s specific drift risks, e.g. widen the face, reshape the jaw, alter the hairline, change facial hair density, smooth the skin] or recast the subject as a generic model type</li>
+<li>Do not make the subject younger, older, more corporate, more polished, more symmetrical, or more conventionally model-like than the reference photos</li>
+</ul>
+<h3>Skin</h3>
+<ul>
+<li>Natural skin texture clearly visible</li>
+<li>[Skin detail to retain, e.g. under-eye shadows, freckles, scars, tone variation]</li>
+<li>[Tone and evenness description]</li>
+<li>No plastic smoothing or glossy artificial skin</li>
+</ul>
+<h3>Hair</h3>
+<ul>
+<li>[Hair length and cut]</li>
+<li>[Hair texture and density, including any variation by region]</li>
+<li>[Hairline shape and any recession or growth pattern]</li>
+<li>Natural hairline, not artificially filled or reshaped</li>
+</ul>
+<h3>Facial Hair</h3>
+<ul>
+<li>[Facial hair style and length, in mm if known — or &quot;none&quot;]</li>
+<li>[Density and variation]</li>
+<li>[Any region that is fuller or sparser]</li>
+<li>[Neckline and edge treatment]</li>
+<li>Avoid overly sharp or hyper-defined barber edges unless the reference photos show them</li>
+</ul>
+<h3>Identity Constraints</h3>
+<ul>
+<li>Must maintain consistent facial structure across all images</li>
+<li>Original reference photos override any generated style anchor if there is a conflict</li>
+<li>The approved generated headshot may guide lighting, realism, and finish, but not facial structure</li>
+<li>No exaggerated expressions</li>
+<li>No artificial beautification or stylization</li>
+<li>No identity drift</li>
+<li>Do not reinterpret the face as a new person</li>
+</ul>
+<hr>
+<h2>2. Facial Feature Map</h2>
+<p>Use this section for the prompt-ready facial map created from uploaded reference images and the approved identity sheet.</p>
+<pre><code class="language-txt">Face shape: [Face shape]
+Jaw / chin: [Jaw / chin]
+Eyes / brows: [Eyes / brows]
+Nose: [Nose]
+Mouth: [Mouth]
+Hair / hairline: [Hair / hairline]
+Facial hair: [Facial hair]
+Skin texture: [Skin texture]
+Natural asymmetry: [Natural asymmetry]
+Drift risks: [Drift risks]
+</code></pre>
+<p>Keep this anatomical and specific. Avoid generic attractiveness language. The purpose is to preserve identity across headshots, lifestyle scenes, podcast images, workspace images, and social content.</p>
+<hr>
+<h2>3. Face Lock Snippet (ALWAYS USE WHEN CONSISTENCY MATTERS)</h2>
+<pre><code class="language-txt">must maintain identical facial structure, same person across all images,
+no variation in bone structure, no reinterpretation,
+consistent face shape, jawline, eyes, and proportions,
+preserve exact eye spacing, brow weight, nose profile, mouth width,
+[chin trait], [hairline trait], and [facial hair trait],
+do not [drift risk 1], [drift risk 2], [drift risk 3],
+smooth the skin, or recast as a generic model
+</code></pre>
+<p>Use this snippet inside prompts when generating batches, changing environments, changing wardrobe, or creating lifestyle imagery.</p>
+<hr>
+<h2>4. Body Composition</h2>
+<ul>
+<li>Height: [Height]</li>
+<li>Weight: [Weight]</li>
+<li>Build: [Build]</li>
+<li>Posture: [Posture]</li>
+</ul>
+<p>Optional future additions:</p>
+<ul>
+<li>Shoulder width: [Shoulder width]</li>
+<li>Torso length: [Torso length]</li>
+<li>Arm build: [Arm build]</li>
+<li>Walking posture: [Walking posture]</li>
+<li>Preferred angles: [Preferred angles]</li>
+</ul>
+<hr>
+<h2>5. Expression System</h2>
+<h3>Primary</h3>
+<ul>
+<li>[Primary expression 1]</li>
+<li>[Primary expression 2]</li>
+<li>[Primary expression 3]</li>
+<li>[Primary expression 4]</li>
+</ul>
+<h3>Secondary</h3>
+<ul>
+<li>[Secondary expression 1]</li>
+<li>[Secondary expression 2]</li>
+<li>[Secondary expression 3]</li>
+</ul>
+<h3>Avoid</h3>
+<ul>
+<li>[Expression to avoid 1]</li>
+<li>[Expression to avoid 2]</li>
+<li>[Expression to avoid 3]</li>
+<li>[Expression to avoid 4]</li>
+</ul>
+<hr>
+<h2>6. Wardrobe System (FLEXIBLE — STYLE DRIVEN)</h2>
+<h3>Style Identity</h3>
+<ul>
+<li>[Style identity line 1: overall wardrobe archetype]</li>
+<li>[Style identity line 2: regional or subcultural influence]</li>
+<li>[Style identity line 3: tension or mix that makes it specific]</li>
+<li>[Style identity line 4]</li>
+<li>[Style identity line 5: how formal or informal it should read]</li>
+</ul>
+<h3>Core Look</h3>
+<ul>
+<li>Outerwear: [Outerwear types]</li>
+<li>Base layers: [Base layer types]</li>
+<li>Collars: [Collar preference]</li>
+<li>Silhouette: [Silhouette preference]</li>
+<li>Fit to avoid: [Fit to avoid]</li>
+</ul>
+<h3>Styling Influences</h3>
+<p>Use these as style references only. Do not show visible brand logos.</p>
+<ul>
+<li>[Brand or designer]: [what it contributes]</li>
+<li>[Brand or designer]: [what it contributes]</li>
+<li>[Brand or designer]: [what it contributes]</li>
+<li>[Brand or designer]: [what it contributes]</li>
+</ul>
+<h3>Color Palette</h3>
+<ul>
+<li>[Color 1]</li>
+<li>[Color 2]</li>
+<li>[Color 3]</li>
+<li>[Color 4]</li>
+<li>[Color 5]</li>
+</ul>
+<h3>Fit</h3>
+<ul>
+<li>[Fit description]</li>
+<li>[Fit to avoid]</li>
+<li>[Fit to avoid]</li>
+</ul>
+<h3>Constraints</h3>
+<ul>
+<li>No visible logos</li>
+<li>[Constraint: graphics]</li>
+<li>[Constraint: trend sensitivity]</li>
+<li>[Constraint: costume-like styling]</li>
+</ul>
+<hr>
+<h2>7. Props &amp; Environment (FLEXIBLE — CONTEXTUAL REALISM)</h2>
+<h3>Environment Style</h3>
+<ul>
+<li>[Environment quality 1, e.g. real, lived-in spaces]</li>
+<li>[Environment quality 2]</li>
+<li>[Environment quality 3]</li>
+<li>[Environment style to avoid]</li>
+</ul>
+<h3>Spaces</h3>
+<ul>
+<li>[Space 1]</li>
+<li>[Space 2]</li>
+<li>[Space 3]</li>
+<li>[Space 4]</li>
+<li>[Space 5]</li>
+<li>[Space 6]</li>
+</ul>
+<h3>Desk Setup</h3>
+<ul>
+<li>[Desk item 1]</li>
+<li>[Desk item 2]</li>
+<li>[Desk item 3]</li>
+<li>[Desk item 4]</li>
+<li>[Desk item 5]</li>
+<li>[Clutter and cable guidance]</li>
+</ul>
+<h3>Props</h3>
+<ul>
+<li>[Prop 1]</li>
+<li>[Prop 2]</li>
+<li>[Prop 3]</li>
+<li>[Prop 4]</li>
+<li>[Prop 5]</li>
+</ul>
+<h3>Constraints</h3>
+<ul>
+<li>No visible brand logos</li>
+<li>[Constraint: staging]</li>
+<li>[Constraint: aesthetic to avoid]</li>
+<li>[Constraint: stock-photo energy]</li>
+</ul>
+<hr>
+<h2>8. Cultural Signal Layer</h2>
+<h3>Identity Context</h3>
+<ul>
+<li>[Cultural signal layer: who this person is, in context]</li>
+<li>[Professional or creative identity]</li>
+<li>[Communities or worlds they move between]</li>
+<li>[Generational or regional signal]</li>
+<li>[Attitude or stance]</li>
+</ul>
+<h3>Visual Signals</h3>
+<ul>
+<li>[Visual signal 1]</li>
+<li>[Visual signal 2]</li>
+<li>[Visual signal 3]</li>
+<li>[Visual signal 4]</li>
+</ul>
+<h3>Energy</h3>
+<ul>
+<li>[Energy word or phrase 1]</li>
+<li>[Energy word or phrase 2]</li>
+<li>[Energy word or phrase 3]</li>
+<li>[Energy word or phrase 4]</li>
+<li>[Energy word or phrase 5]</li>
+</ul>
+<h3>Avoid</h3>
+<ul>
+<li>[Energy to avoid 1]</li>
+<li>[Energy to avoid 2]</li>
+<li>[Energy to avoid 3]</li>
+<li>[Energy to avoid 4]</li>
+</ul>
+<hr>
+<h2>9. Camera Presets</h2>
+<p>Adjust the framing language to your character, but keep the face dominant in every preset.</p>
+<h3>A. Primary Headshot</h3>
+<p>Use for LinkedIn, profile images, press, and website hero.</p>
+<pre><code class="language-txt">85mm lens, f/2.0, shallow depth of field, eye-level framing,
+centered composition, sharp focus on eyes, natural skin texture
+</code></pre>
+<h3>B. Lifestyle / Work Mode</h3>
+<p>Use for website sections, blog images, café scenes, and workspace shots.</p>
+<pre><code class="language-txt">70mm lens, f/2.8, slight 3/4 angle, waist-up framing,
+face large and sharp, environment secondary, subtle background blur
+</code></pre>
+<h3>C. Cinematic / Brand</h3>
+<p>Use for podcast, speaking, story, and campaign imagery.</p>
+<pre><code class="language-txt">70mm lens, f/2.8, eye-level or very slight low angle,
+face large and sharp, cinematic depth without obscuring identity
+</code></pre>
+<h3>D. Desk / Builder Mode</h3>
+<p>Use for desk, monitor, laptop work, and maker scenes.</p>
+<pre><code class="language-txt">70mm lens, f/3.2, front-facing or slight 3/4 angle,
+face dominant, workspace context visible but secondary
+</code></pre>
+<hr>
+<h2>10. Lighting Presets</h2>
+<h3>A. Soft Studio</h3>
+<pre><code class="language-txt">soft diffused key light at 45 degrees, subtle fill light,
+gentle shadow falloff, neutral tones, natural skin tones
+</code></pre>
+<h3>B. Natural Window Light</h3>
+<pre><code class="language-txt">soft side lighting, warm highlights, realistic indoor lighting,
+ambient bounce light, slight warmth, natural shadows
+</code></pre>
+<h3>C. Cinematic Low Key</h3>
+<pre><code class="language-txt">directional lighting, deeper shadows, subtle rim light,
+high contrast, moody tones, realistic skin detail
+</code></pre>
+<h3>D. Bright Productivity</h3>
+<pre><code class="language-txt">even front lighting, minimal shadows, clean white balance,
+high clarity, focused workspace energy
+</code></pre>
+<h3>E. Warm Café</h3>
+<pre><code class="language-txt">warm ambient lighting, soft practical lights in background,
+golden tones, shallow depth of field, cozy environment lighting
+</code></pre>
+<hr>
+<h2>11. Pose System</h2>
+<h3>A. Neutral Authority</h3>
+<ul>
+<li>Straight posture</li>
+<li>Shoulders squared</li>
+<li>Direct eye contact</li>
+<li>Calm expression</li>
+</ul>
+<h3>B. Builder Mode</h3>
+<ul>
+<li>Slight forward lean</li>
+<li>Hands engaged: typing, holding laptop, writing</li>
+<li>Eyes focused off-camera</li>
+<li>Feels in the middle of work</li>
+</ul>
+<h3>C. Thinker</h3>
+<ul>
+<li>Looking slightly off-camera</li>
+<li>Hand near chin or resting on table</li>
+<li>Relaxed posture</li>
+<li>Reflective but not staged</li>
+</ul>
+<h3>D. Speaker</h3>
+<ul>
+<li>One or both hands gesturing</li>
+<li>Mid-speech expression</li>
+<li>Slight body rotation</li>
+<li>Presence without exaggeration</li>
+</ul>
+<h3>E. Candid Movement</h3>
+<ul>
+<li>Walking or transitioning</li>
+<li>Looking away from camera</li>
+<li>Natural motion</li>
+<li>Slight imperfect framing allowed</li>
+</ul>
+<hr>
+<h2>12. Shot List by Platform</h2>
+<p>Keep or replace these lists depending on where your character&#39;s images will be used.</p>
+<h3>LinkedIn</h3>
+<ul>
+<li>Clean primary headshot</li>
+<li>Slight smile headshot</li>
+<li>3/4 angle professional portrait</li>
+<li>Desk-side working portrait</li>
+</ul>
+<h3>Website</h3>
+<ul>
+<li>Standing desk setup with dual monitors</li>
+<li>Seated workspace portrait</li>
+<li>Thinker pose in home office</li>
+<li>Lifestyle image in café</li>
+<li>Portrait for about section</li>
+</ul>
+<h3>Podcast</h3>
+<ul>
+<li>Podcast portrait with face unobstructed</li>
+<li>Speaking pose with microphone low or off to the side</li>
+<li>Cinematic portrait with controlled shadows</li>
+<li>Desk recording setup</li>
+</ul>
+<h3>Social Content</h3>
+<ul>
+<li>Coffee shop working</li>
+<li>Notebook planning</li>
+<li>Walking through coworking space</li>
+<li>Casual candid shot with laptop</li>
+<li>Behind-the-scenes image</li>
+</ul>
+<hr>
+<h2>13. Batch Generation System</h2>
+<p>Generate in sets of 6–12 images using:</p>
+<ul>
+<li>Same Character DNA</li>
+<li>Same Face Lock snippet</li>
+<li>Same lighting preset per batch</li>
+<li>Same wardrobe palette</li>
+<li>Slight variation in pose, angle, framing, and environment details</li>
+</ul>
+<p>Goal:</p>
+<pre><code class="language-txt">Mimic a real photoshoot session, not a set of disconnected AI outputs.
+</code></pre>
+<hr>
+<h2>14. Quick Consistency Check</h2>
+<p>After generating a batch, ask:</p>
+<ol>
+<li>Does the face still look like the same person?</li>
+<li>Is the hairline consistent?</li>
+<li>Is the facial hair length and density consistent?</li>
+<li>Does the skin texture still feel natural?</li>
+<li>Does the image feel personal, or does it feel like stock photography?</li>
+</ol>
+<p>Keep images that pass. Refine and rerun images that drift.</p>
+<hr>
+<h2>15. Global Constraints (ALWAYS APPLY)</h2>
+<pre><code class="language-txt">photorealistic, natural skin texture, consistent identity,
+no visible brands, no distorted face, no stylization,
+no hyper-glossy skin, no stock-photo energy,
+natural candid moment, slightly imperfect composition,
+lived-in environment
+</code></pre>
+<hr>
+<h2>16. Prompt Assembly Structure</h2>
+<p>Use this format for all generations:</p>
+<pre><code class="language-txt">[Character DNA]
++
+[Face Lock Snippet]
++
+[Pose]
++
+[Outfit Description]
++
+[Environment / Props]
++
+[Camera Preset]
++
+[Lighting Preset]
++
+[Global Constraints]
+</code></pre>
+<hr>
+<h2>17. Example Prompt</h2>
+<p>Fill each bracket from the sections above before generating.</p>
+<pre><code class="language-txt">Photorealistic image of the same [subject description], [face shape] with [jaw / chin description], [eye description], [expression], natural skin texture with [skin detail to retain].
+
+[Hair length, density, and hairline description], natural hairline, [facial hair description with length and density].
+
+Must maintain identical facial structure, same person across all images, no variation in bone structure, no reinterpretation, consistent face shape, jawline, eyes, and proportions. Preserve exact eye spacing, brow weight, nose profile, mouth width, [chin trait], [hairline trait], and [facial hair trait]. Do not [drift risk 1], [drift risk 2], [drift risk 3], smooth the skin, or recast as a generic model.
+
+Wearing [outfit from the Wardrobe System], [fit], minimal styling, no hat, no headphones, no visible logos.
+
+[Pose and environment from the Props &amp; Environment section], environment feels lived-in but remains secondary to the face.
+
+[Camera preset].
+
+[Lighting preset].
+
+Photorealistic, consistent identity, natural skin texture, no visible brands, natural candid moment, lived-in environment, not a stock photo. Reject if [drift risk 1], [drift risk 2], or the subject looks like a different person.
+</code></pre>
+<p>For a fully filled-in version of this prompt shape, see the &quot;Worked example&quot; blocks in <code>skills/character-md/references/prompt-assembly.md</code>, <code>references/identity-ladder-prompts.md</code>, <code>references/lifestyle-prompts.md</code>, and <code>references/drift-diagnostics.md</code>.</p>
+</article></div><script src="/character.md/docs/_next/static/chunks/webpack-327dfbd6c10397f4.js" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0]);self.__next_f.push([2,null])</script><script>self.__next_f.push([1,"1:HL[\"/character.md/docs/_next/static/css/01abcb4e020995ca.css\",\"style\"]\n"])</script><script>self.__next_f.push([1,"2:I[2846,[],\"\"]\n5:I[4707,[],\"\"]\n6:I[6423,[],\"\"]\n8:I[1060,[],\"\"]\n9:[]\n"])</script><script>self.__next_f.push([1,"0:[\"$\",\"$L2\",null,{\"buildId\":\"4yzkqfNARecQUiukidCRm\",\"assetPrefix\":\"/character.md/docs\",\"urlParts\":[\"\",\"character\",\"\"],\"initialTree\":[\"\",{\"children\":[\"character\",{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",true],\"initialSeedData\":[\"\",{\"children\":[\"character\",{\"children\":[\"__PAGE__\",{},[[\"$L3\",\"$L4\",null],null],null]},[null,[\"$\",\"$L5\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"character\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L6\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]],null]},[[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/character.md/docs/_next/static/css/01abcb4e020995ca.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"children\":[\"$\",\"body\",null,{\"children\":[\"$\",\"$L5\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L6\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":\"404\"}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],\"notFoundStyles\":[]}]}]}]],null],null],\"couldBeIntercepted\":false,\"initialHead\":[null,\"$L7\"],\"globalErrorComponent\":\"$8\",\"missingSlots\":\"$W9\"}]\n"])</script><script>self.__next_f.push([1,"a:I[2972,[\"972\",\"static/chunks/972-7e24b50677a3689b.js\",\"538\",\"static/chunks/app/character/page-8d4c6c563182b46b.js\"],\"\"]\nb:T421b,"])</script><script>self.__next_f.push([1,"\u003ch1\u003echaracter.md\u003c/h1\u003e\n\u003ch2\u003eOverview\u003c/h2\u003e\n\u003cp\u003eThis document is the reusable \u003cstrong\u003eCharacter DNA and Visual Generation System\u003c/strong\u003e template for a consistent, photorealistic representation of the same individual across generated images.\u003c/p\u003e\n\u003cp\u003eEvery bracketed value below is a placeholder. Replace each one with the details of \u003cem\u003eyour\u003c/em\u003e character, taken from your own reference photos, Facial Feature Map, and approved identity sheet. Delete any placeholder you do not need. Do not ship this file with placeholders still in it.\u003c/p\u003e\n\u003cp\u003ePriority:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\u003cstrong\u003eStrict:\u003c/strong\u003e facial features, hair, identity, realism\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eFlexible:\u003c/strong\u003e outfit, environment, composition\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eUse your filled copy of this file as the reusable text source of truth for image generation. If you create a Character.md identity sheet, treat the approved sheet as the visual source of truth and translate its stable face, hair, styling, and drift-prevention notes into your file.\u003c/p\u003e\n\u003cp\u003eReference priority:\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003eOriginal reference photos: identity truth\u003c/li\u003e\n\u003cli\u003eApproved anchor headshot: quality and style anchor\u003c/li\u003e\n\u003cli\u003eApproved multi-angle identity sheet: visual source of truth\u003c/li\u003e\n\u003cli\u003eYour filled character file: reusable text source of truth\u003c/li\u003e\n\u003c/ol\u003e\n\u003cp\u003eStyle reference images may guide wardrobe, color, texture, and vibe only. They must not change the facial identity.\u003c/p\u003e\n\u003chr\u003e\n\u003ch2\u003e1. Character DNA (STRICT — DO NOT MODIFY LIGHTLY)\u003c/h2\u003e\n\u003cp\u003ePhotorealistic image of the same [subject description: gender presentation, approximate age range, skin tone and undertone].\u003c/p\u003e\n\u003ch3\u003eFace\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Face shape and overall facial silhouette]\u003c/li\u003e\n\u003cli\u003e[Jawline description and how it meets the chin]\u003c/li\u003e\n\u003cli\u003e[Cheekbone structure]\u003c/li\u003e\n\u003cli\u003e[Facial proportions and any natural asymmetry]\u003c/li\u003e\n\u003cli\u003e[Eye shape, eye color, eyelid character]\u003c/li\u003e\n\u003cli\u003e[Brow weight and shape] — do not raise, sharpen, or reshape the brow\u003c/li\u003e\n\u003cli\u003eNose bridge and profile must remain consistent with the reference photos: [nose description]\u003c/li\u003e\n\u003cli\u003eMouth width and lip shape must remain consistent with the reference photos: [mouth description]\u003c/li\u003e\n\u003cli\u003e[Default expression: e.g. neutral, calm, composed]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eFacial Identity Lock\u003c/h3\u003e\n\u003cp\u003eUse the original reference photos as the identity truth. Use the best approved generated headshot only as a quality and style anchor.\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003ePreserve exact face proportions from the reference photos\u003c/li\u003e\n\u003cli\u003ePreserve [the character\u0026#39;s distinguishing structural traits, e.g. facial silhouette, temple shape]\u003c/li\u003e\n\u003cli\u003ePreserve the specific eye shape, brow weight, nose bridge/profile, mouth width, chin shape, and facial hair density\u003c/li\u003e\n\u003cli\u003eKeep the face recognizable when cropped away from the outfit, background, and scene\u003c/li\u003e\n\u003cli\u003eDo not [list this character\u0026#39;s specific drift risks, e.g. widen the face, reshape the jaw, alter the hairline, change facial hair density, smooth the skin] or recast the subject as a generic model type\u003c/li\u003e\n\u003cli\u003eDo not make the subject younger, older, more corporate, more polished, more symmetrical, or more conventionally model-like than the reference photos\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eSkin\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eNatural skin texture clearly visible\u003c/li\u003e\n\u003cli\u003e[Skin detail to retain, e.g. under-eye shadows, freckles, scars, tone variation]\u003c/li\u003e\n\u003cli\u003e[Tone and evenness description]\u003c/li\u003e\n\u003cli\u003eNo plastic smoothing or glossy artificial skin\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eHair\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Hair length and cut]\u003c/li\u003e\n\u003cli\u003e[Hair texture and density, including any variation by region]\u003c/li\u003e\n\u003cli\u003e[Hairline shape and any recession or growth pattern]\u003c/li\u003e\n\u003cli\u003eNatural hairline, not artificially filled or reshaped\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eFacial Hair\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Facial hair style and length, in mm if known — or \u0026quot;none\u0026quot;]\u003c/li\u003e\n\u003cli\u003e[Density and variation]\u003c/li\u003e\n\u003cli\u003e[Any region that is fuller or sparser]\u003c/li\u003e\n\u003cli\u003e[Neckline and edge treatment]\u003c/li\u003e\n\u003cli\u003eAvoid overly sharp or hyper-defined barber edges unless the reference photos show them\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eIdentity Constraints\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eMust maintain consistent facial structure across all images\u003c/li\u003e\n\u003cli\u003eOriginal reference photos override any generated style anchor if there is a conflict\u003c/li\u003e\n\u003cli\u003eThe approved generated headshot may guide lighting, realism, and finish, but not facial structure\u003c/li\u003e\n\u003cli\u003eNo exaggerated expressions\u003c/li\u003e\n\u003cli\u003eNo artificial beautification or stylization\u003c/li\u003e\n\u003cli\u003eNo identity drift\u003c/li\u003e\n\u003cli\u003eDo not reinterpret the face as a new person\u003c/li\u003e\n\u003c/ul\u003e\n\u003chr\u003e\n\u003ch2\u003e2. Facial Feature Map\u003c/h2\u003e\n\u003cp\u003eUse this section for the prompt-ready facial map created from uploaded reference images and the approved identity sheet.\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003eFace shape: [Face shape]\nJaw / chin: [Jaw / chin]\nEyes / brows: [Eyes / brows]\nNose: [Nose]\nMouth: [Mouth]\nHair / hairline: [Hair / hairline]\nFacial hair: [Facial hair]\nSkin texture: [Skin texture]\nNatural asymmetry: [Natural asymmetry]\nDrift risks: [Drift risks]\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eKeep this anatomical and specific. Avoid generic attractiveness language. The purpose is to preserve identity across headshots, lifestyle scenes, podcast images, workspace images, and social content.\u003c/p\u003e\n\u003chr\u003e\n\u003ch2\u003e3. Face Lock Snippet (ALWAYS USE WHEN CONSISTENCY MATTERS)\u003c/h2\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003emust maintain identical facial structure, same person across all images,\nno variation in bone structure, no reinterpretation,\nconsistent face shape, jawline, eyes, and proportions,\npreserve exact eye spacing, brow weight, nose profile, mouth width,\n[chin trait], [hairline trait], and [facial hair trait],\ndo not [drift risk 1], [drift risk 2], [drift risk 3],\nsmooth the skin, or recast as a generic model\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eUse this snippet inside prompts when generating batches, changing environments, changing wardrobe, or creating lifestyle imagery.\u003c/p\u003e\n\u003chr\u003e\n\u003ch2\u003e4. Body Composition\u003c/h2\u003e\n\u003cul\u003e\n\u003cli\u003eHeight: [Height]\u003c/li\u003e\n\u003cli\u003eWeight: [Weight]\u003c/li\u003e\n\u003cli\u003eBuild: [Build]\u003c/li\u003e\n\u003cli\u003ePosture: [Posture]\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eOptional future additions:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003eShoulder width: [Shoulder width]\u003c/li\u003e\n\u003cli\u003eTorso length: [Torso length]\u003c/li\u003e\n\u003cli\u003eArm build: [Arm build]\u003c/li\u003e\n\u003cli\u003eWalking posture: [Walking posture]\u003c/li\u003e\n\u003cli\u003ePreferred angles: [Preferred angles]\u003c/li\u003e\n\u003c/ul\u003e\n\u003chr\u003e\n\u003ch2\u003e5. Expression System\u003c/h2\u003e\n\u003ch3\u003ePrimary\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Primary expression 1]\u003c/li\u003e\n\u003cli\u003e[Primary expression 2]\u003c/li\u003e\n\u003cli\u003e[Primary expression 3]\u003c/li\u003e\n\u003cli\u003e[Primary expression 4]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eSecondary\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Secondary expression 1]\u003c/li\u003e\n\u003cli\u003e[Secondary expression 2]\u003c/li\u003e\n\u003cli\u003e[Secondary expression 3]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eAvoid\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Expression to avoid 1]\u003c/li\u003e\n\u003cli\u003e[Expression to avoid 2]\u003c/li\u003e\n\u003cli\u003e[Expression to avoid 3]\u003c/li\u003e\n\u003cli\u003e[Expression to avoid 4]\u003c/li\u003e\n\u003c/ul\u003e\n\u003chr\u003e\n\u003ch2\u003e6. Wardrobe System (FLEXIBLE — STYLE DRIVEN)\u003c/h2\u003e\n\u003ch3\u003eStyle Identity\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Style identity line 1: overall wardrobe archetype]\u003c/li\u003e\n\u003cli\u003e[Style identity line 2: regional or subcultural influence]\u003c/li\u003e\n\u003cli\u003e[Style identity line 3: tension or mix that makes it specific]\u003c/li\u003e\n\u003cli\u003e[Style identity line 4]\u003c/li\u003e\n\u003cli\u003e[Style identity line 5: how formal or informal it should read]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eCore Look\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eOuterwear: [Outerwear types]\u003c/li\u003e\n\u003cli\u003eBase layers: [Base layer types]\u003c/li\u003e\n\u003cli\u003eCollars: [Collar preference]\u003c/li\u003e\n\u003cli\u003eSilhouette: [Silhouette preference]\u003c/li\u003e\n\u003cli\u003eFit to avoid: [Fit to avoid]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eStyling Influences\u003c/h3\u003e\n\u003cp\u003eUse these as style references only. Do not show visible brand logos.\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e[Brand or designer]: [what it contributes]\u003c/li\u003e\n\u003cli\u003e[Brand or designer]: [what it contributes]\u003c/li\u003e\n\u003cli\u003e[Brand or designer]: [what it contributes]\u003c/li\u003e\n\u003cli\u003e[Brand or designer]: [what it contributes]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eColor Palette\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Color 1]\u003c/li\u003e\n\u003cli\u003e[Color 2]\u003c/li\u003e\n\u003cli\u003e[Color 3]\u003c/li\u003e\n\u003cli\u003e[Color 4]\u003c/li\u003e\n\u003cli\u003e[Color 5]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eFit\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Fit description]\u003c/li\u003e\n\u003cli\u003e[Fit to avoid]\u003c/li\u003e\n\u003cli\u003e[Fit to avoid]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eConstraints\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eNo visible logos\u003c/li\u003e\n\u003cli\u003e[Constraint: graphics]\u003c/li\u003e\n\u003cli\u003e[Constraint: trend sensitivity]\u003c/li\u003e\n\u003cli\u003e[Constraint: costume-like styling]\u003c/li\u003e\n\u003c/ul\u003e\n\u003chr\u003e\n\u003ch2\u003e7. Props \u0026amp; Environment (FLEXIBLE — CONTEXTUAL REALISM)\u003c/h2\u003e\n\u003ch3\u003eEnvironment Style\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Environment quality 1, e.g. real, lived-in spaces]\u003c/li\u003e\n\u003cli\u003e[Environment quality 2]\u003c/li\u003e\n\u003cli\u003e[Environment quality 3]\u003c/li\u003e\n\u003cli\u003e[Environment style to avoid]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eSpaces\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Space 1]\u003c/li\u003e\n\u003cli\u003e[Space 2]\u003c/li\u003e\n\u003cli\u003e[Space 3]\u003c/li\u003e\n\u003cli\u003e[Space 4]\u003c/li\u003e\n\u003cli\u003e[Space 5]\u003c/li\u003e\n\u003cli\u003e[Space 6]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eDesk Setup\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Desk item 1]\u003c/li\u003e\n\u003cli\u003e[Desk item 2]\u003c/li\u003e\n\u003cli\u003e[Desk item 3]\u003c/li\u003e\n\u003cli\u003e[Desk item 4]\u003c/li\u003e\n\u003cli\u003e[Desk item 5]\u003c/li\u003e\n\u003cli\u003e[Clutter and cable guidance]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eProps\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Prop 1]\u003c/li\u003e\n\u003cli\u003e[Prop 2]\u003c/li\u003e\n\u003cli\u003e[Prop 3]\u003c/li\u003e\n\u003cli\u003e[Prop 4]\u003c/li\u003e\n\u003cli\u003e[Prop 5]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eConstraints\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eNo visible brand logos\u003c/li\u003e\n\u003cli\u003e[Constraint: staging]\u003c/li\u003e\n\u003cli\u003e[Constraint: aesthetic to avoid]\u003c/li\u003e\n\u003cli\u003e[Constraint: stock-photo energy]\u003c/li\u003e\n\u003c/ul\u003e\n\u003chr\u003e\n\u003ch2\u003e8. Cultural Signal Layer\u003c/h2\u003e\n\u003ch3\u003eIdentity Context\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Cultural signal layer: who this person is, in context]\u003c/li\u003e\n\u003cli\u003e[Professional or creative identity]\u003c/li\u003e\n\u003cli\u003e[Communities or worlds they move between]\u003c/li\u003e\n\u003cli\u003e[Generational or regional signal]\u003c/li\u003e\n\u003cli\u003e[Attitude or stance]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eVisual Signals\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Visual signal 1]\u003c/li\u003e\n\u003cli\u003e[Visual signal 2]\u003c/li\u003e\n\u003cli\u003e[Visual signal 3]\u003c/li\u003e\n\u003cli\u003e[Visual signal 4]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eEnergy\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Energy word or phrase 1]\u003c/li\u003e\n\u003cli\u003e[Energy word or phrase 2]\u003c/li\u003e\n\u003cli\u003e[Energy word or phrase 3]\u003c/li\u003e\n\u003cli\u003e[Energy word or phrase 4]\u003c/li\u003e\n\u003cli\u003e[Energy word or phrase 5]\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eAvoid\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e[Energy to avoid 1]\u003c/li\u003e\n\u003cli\u003e[Energy to avoid 2]\u003c/li\u003e\n\u003cli\u003e[Energy to avoid 3]\u003c/li\u003e\n\u003cli\u003e[Energy to avoid 4]\u003c/li\u003e\n\u003c/ul\u003e\n\u003chr\u003e\n\u003ch2\u003e9. Camera Presets\u003c/h2\u003e\n\u003cp\u003eAdjust the framing language to your character, but keep the face dominant in every preset.\u003c/p\u003e\n\u003ch3\u003eA. Primary Headshot\u003c/h3\u003e\n\u003cp\u003eUse for LinkedIn, profile images, press, and website hero.\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003e85mm lens, f/2.0, shallow depth of field, eye-level framing,\ncentered composition, sharp focus on eyes, natural skin texture\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch3\u003eB. Lifestyle / Work Mode\u003c/h3\u003e\n\u003cp\u003eUse for website sections, blog images, café scenes, and workspace shots.\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003e70mm lens, f/2.8, slight 3/4 angle, waist-up framing,\nface large and sharp, environment secondary, subtle background blur\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch3\u003eC. Cinematic / Brand\u003c/h3\u003e\n\u003cp\u003eUse for podcast, speaking, story, and campaign imagery.\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003e70mm lens, f/2.8, eye-level or very slight low angle,\nface large and sharp, cinematic depth without obscuring identity\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch3\u003eD. Desk / Builder Mode\u003c/h3\u003e\n\u003cp\u003eUse for desk, monitor, laptop work, and maker scenes.\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003e70mm lens, f/3.2, front-facing or slight 3/4 angle,\nface dominant, workspace context visible but secondary\n\u003c/code\u003e\u003c/pre\u003e\n\u003chr\u003e\n\u003ch2\u003e10. Lighting Presets\u003c/h2\u003e\n\u003ch3\u003eA. Soft Studio\u003c/h3\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003esoft diffused key light at 45 degrees, subtle fill light,\ngentle shadow falloff, neutral tones, natural skin tones\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch3\u003eB. Natural Window Light\u003c/h3\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003esoft side lighting, warm highlights, realistic indoor lighting,\nambient bounce light, slight warmth, natural shadows\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch3\u003eC. Cinematic Low Key\u003c/h3\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003edirectional lighting, deeper shadows, subtle rim light,\nhigh contrast, moody tones, realistic skin detail\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch3\u003eD. Bright Productivity\u003c/h3\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003eeven front lighting, minimal shadows, clean white balance,\nhigh clarity, focused workspace energy\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch3\u003eE. Warm Café\u003c/h3\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003ewarm ambient lighting, soft practical lights in background,\ngolden tones, shallow depth of field, cozy environment lighting\n\u003c/code\u003e\u003c/pre\u003e\n\u003chr\u003e\n\u003ch2\u003e11. Pose System\u003c/h2\u003e\n\u003ch3\u003eA. Neutral Authority\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eStraight posture\u003c/li\u003e\n\u003cli\u003eShoulders squared\u003c/li\u003e\n\u003cli\u003eDirect eye contact\u003c/li\u003e\n\u003cli\u003eCalm expression\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eB. Builder Mode\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eSlight forward lean\u003c/li\u003e\n\u003cli\u003eHands engaged: typing, holding laptop, writing\u003c/li\u003e\n\u003cli\u003eEyes focused off-camera\u003c/li\u003e\n\u003cli\u003eFeels in the middle of work\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eC. Thinker\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eLooking slightly off-camera\u003c/li\u003e\n\u003cli\u003eHand near chin or resting on table\u003c/li\u003e\n\u003cli\u003eRelaxed posture\u003c/li\u003e\n\u003cli\u003eReflective but not staged\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eD. Speaker\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eOne or both hands gesturing\u003c/li\u003e\n\u003cli\u003eMid-speech expression\u003c/li\u003e\n\u003cli\u003eSlight body rotation\u003c/li\u003e\n\u003cli\u003ePresence without exaggeration\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eE. Candid Movement\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eWalking or transitioning\u003c/li\u003e\n\u003cli\u003eLooking away from camera\u003c/li\u003e\n\u003cli\u003eNatural motion\u003c/li\u003e\n\u003cli\u003eSlight imperfect framing allowed\u003c/li\u003e\n\u003c/ul\u003e\n\u003chr\u003e\n\u003ch2\u003e12. Shot List by Platform\u003c/h2\u003e\n\u003cp\u003eKeep or replace these lists depending on where your character\u0026#39;s images will be used.\u003c/p\u003e\n\u003ch3\u003eLinkedIn\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eClean primary headshot\u003c/li\u003e\n\u003cli\u003eSlight smile headshot\u003c/li\u003e\n\u003cli\u003e3/4 angle professional portrait\u003c/li\u003e\n\u003cli\u003eDesk-side working portrait\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eWebsite\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eStanding desk setup with dual monitors\u003c/li\u003e\n\u003cli\u003eSeated workspace portrait\u003c/li\u003e\n\u003cli\u003eThinker pose in home office\u003c/li\u003e\n\u003cli\u003eLifestyle image in café\u003c/li\u003e\n\u003cli\u003ePortrait for about section\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003ePodcast\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003ePodcast portrait with face unobstructed\u003c/li\u003e\n\u003cli\u003eSpeaking pose with microphone low or off to the side\u003c/li\u003e\n\u003cli\u003eCinematic portrait with controlled shadows\u003c/li\u003e\n\u003cli\u003eDesk recording setup\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003eSocial Content\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eCoffee shop working\u003c/li\u003e\n\u003cli\u003eNotebook planning\u003c/li\u003e\n\u003cli\u003eWalking through coworking space\u003c/li\u003e\n\u003cli\u003eCasual candid shot with laptop\u003c/li\u003e\n\u003cli\u003eBehind-the-scenes image\u003c/li\u003e\n\u003c/ul\u003e\n\u003chr\u003e\n\u003ch2\u003e13. Batch Generation System\u003c/h2\u003e\n\u003cp\u003eGenerate in sets of 6–12 images using:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003eSame Character DNA\u003c/li\u003e\n\u003cli\u003eSame Face Lock snippet\u003c/li\u003e\n\u003cli\u003eSame lighting preset per batch\u003c/li\u003e\n\u003cli\u003eSame wardrobe palette\u003c/li\u003e\n\u003cli\u003eSlight variation in pose, angle, framing, and environment details\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eGoal:\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003eMimic a real photoshoot session, not a set of disconnected AI outputs.\n\u003c/code\u003e\u003c/pre\u003e\n\u003chr\u003e\n\u003ch2\u003e14. Quick Consistency Check\u003c/h2\u003e\n\u003cp\u003eAfter generating a batch, ask:\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003eDoes the face still look like the same person?\u003c/li\u003e\n\u003cli\u003eIs the hairline consistent?\u003c/li\u003e\n\u003cli\u003eIs the facial hair length and density consistent?\u003c/li\u003e\n\u003cli\u003eDoes the skin texture still feel natural?\u003c/li\u003e\n\u003cli\u003eDoes the image feel personal, or does it feel like stock photography?\u003c/li\u003e\n\u003c/ol\u003e\n\u003cp\u003eKeep images that pass. Refine and rerun images that drift.\u003c/p\u003e\n\u003chr\u003e\n\u003ch2\u003e15. Global Constraints (ALWAYS APPLY)\u003c/h2\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003ephotorealistic, natural skin texture, consistent identity,\nno visible brands, no distorted face, no stylization,\nno hyper-glossy skin, no stock-photo energy,\nnatural candid moment, slightly imperfect composition,\nlived-in environment\n\u003c/code\u003e\u003c/pre\u003e\n\u003chr\u003e\n\u003ch2\u003e16. Prompt Assembly Structure\u003c/h2\u003e\n\u003cp\u003eUse this format for all generations:\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003e[Character DNA]\n+\n[Face Lock Snippet]\n+\n[Pose]\n+\n[Outfit Description]\n+\n[Environment / Props]\n+\n[Camera Preset]\n+\n[Lighting Preset]\n+\n[Global Constraints]\n\u003c/code\u003e\u003c/pre\u003e\n\u003chr\u003e\n\u003ch2\u003e17. Example Prompt\u003c/h2\u003e\n\u003cp\u003eFill each bracket from the sections above before generating.\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"language-txt\"\u003ePhotorealistic image of the same [subject description], [face shape] with [jaw / chin description], [eye description], [expression], natural skin texture with [skin detail to retain].\n\n[Hair length, density, and hairline description], natural hairline, [facial hair description with length and density].\n\nMust maintain identical facial structure, same person across all images, no variation in bone structure, no reinterpretation, consistent face shape, jawline, eyes, and proportions. Preserve exact eye spacing, brow weight, nose profile, mouth width, [chin trait], [hairline trait], and [facial hair trait]. Do not [drift risk 1], [drift risk 2], [drift risk 3], smooth the skin, or recast as a generic model.\n\nWearing [outfit from the Wardrobe System], [fit], minimal styling, no hat, no headphones, no visible logos.\n\n[Pose and environment from the Props \u0026amp; Environment section], environment feels lived-in but remains secondary to the face.\n\n[Camera preset].\n\n[Lighting preset].\n\nPhotorealistic, consistent identity, natural skin texture, no visible brands, natural candid moment, lived-in environment, not a stock photo. Reject if [drift risk 1], [drift risk 2], or the subject looks like a different person.\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eFor a fully filled-in version of this prompt shape, see the \u0026quot;Worked example\u0026quot; blocks in \u003ccode\u003eskills/character-md/references/prompt-assembly.md\u003c/code\u003e, \u003ccode\u003ereferences/identity-ladder-prompts.md\u003c/code\u003e, \u003ccode\u003ereferences/lifestyle-prompts.md\u003c/code\u003e, and \u003ccode\u003ereferences/drift-diagnostics.md\u003c/code\u003e.\u003c/p\u003e\n"])</script><script>self.__next_f.push([1,"4:[[\"$\",\"nav\",null,{\"children\":[\"$\",\"div\",null,{\"className\":\"container\",\"children\":[[\"$\",\"$La\",null,{\"href\":\"/\",\"children\":[\"$\",\"strong\",null,{\"children\":\"Character.md\"}]}],[\"$\",\"div\",null,{\"children\":[[\"$\",\"$La\",null,{\"href\":\"/\",\"children\":\"README\"}],[\"$\",\"$La\",null,{\"href\":\"/agents\",\"children\":\"AGENTS\"}],[\"$\",\"$La\",null,{\"href\":\"/character\",\"children\":\"Character.md\"}]]}]]}]}],[\"$\",\"div\",null,{\"className\":\"container\",\"children\":[\"$\",\"article\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$b\"}}]}]]\n7:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"1\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"2\",{\"children\":\"Character.md\"}],[\"$\",\"meta\",\"3\",{\"name\":\"description\",\"content\":\"A cross-agent skill kit for creating consistent photorealistic AI characters\"}]]\n3:null\n"])</script></body></html>

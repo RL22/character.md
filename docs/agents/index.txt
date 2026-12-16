@@ -1,0 +1,36 @@
+3:I[4707,[],""]
+4:I[6423,[],""]
+0:["4yzkqfNARecQUiukidCRm",[[["",{"children":["agents",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",{"children":["agents",{"children":["__PAGE__",{},[["$L1","$L2",null],null],null]},[null,["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children","agents","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/character.md/docs/_next/static/css/01abcb4e020995ca.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}]}]}]],null],null],["$L5",null]]]]
+6:I[2972,["972","static/chunks/972-7e24b50677a3689b.js","718","static/chunks/app/agents/page-1b71746b7ccf553e.js"],""]
+7:T742,<h1>AGENTS.md</h1>
+<h2>Project Purpose</h2>
+<p>Character.md is a cross-agent skill kit for creating consistent photorealistic AI characters. The main product is the skill at <code>skills/character-md/SKILL.md</code>.</p>
+<p>Use this repo to maintain the skill instructions, optional references, visual example assets, and the reusable <code>character.md</code> template.</p>
+<h2>Source Of Truth</h2>
+<ul>
+<li><code>skills/character-md/SKILL.md</code> is the main workflow entry point.</li>
+<li><code>skills/character-md/references/</code> contains optional supporting prompts, diagnostics, examples, and checklists.</li>
+<li><code>skills/character-md/assets/</code> contains visual examples and reusable reference assets.</li>
+<li><code>character.md</code> is the reusable user-facing text template.</li>
+<li>Do not duplicate the full workflow across root docs. Point agents back to the skill.</li>
+</ul>
+<h2>Editing Rules</h2>
+<ul>
+<li>Keep the repo skill-first, not plugin-first.</li>
+<li>Keep root docs short and focused on discovery.</li>
+<li>Do not add local Python, OpenCV, MediaPipe, model-download, or landmark-detection requirements for v1.</li>
+<li>Preserve prompt, diagnostic, and example content when reorganizing.</li>
+<li>Remove generated clutter such as <code>.DS_Store</code>.</li>
+<li>Do not treat bundled example assets as the default character.</li>
+</ul>
+<h2>Validation</h2>
+<p>For markdown-only changes:</p>
+<ul>
+<li>Confirm <code>skills/character-md/SKILL.md</code> has valid YAML frontmatter with <code>name</code> and <code>description</code>.</li>
+<li>Confirm every optional reference is linked from <code>SKILL.md</code>.</li>
+<li>Confirm root <code>README.md</code>, <code>AGENTS.md</code>, and <code>CLAUDE.md</code> do not contradict the skill.</li>
+<li>Confirm <code>git status</code> shows only intentional changes.</li>
+</ul>
+2:[["$","nav",null,{"children":["$","div",null,{"className":"container","children":[["$","$L6",null,{"href":"/","children":["$","strong",null,{"children":"Character.md"}]}],["$","div",null,{"children":[["$","$L6",null,{"href":"/","children":"README"}],["$","$L6",null,{"href":"/agents","children":"AGENTS"}],["$","$L6",null,{"href":"/character","children":"Character.md"}]]}]]}]}],["$","div",null,{"className":"container","children":["$","article",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]}]]
+5:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"charSet":"utf-8"}],["$","title","2",{"children":"Character.md"}],["$","meta","3",{"name":"description","content":"A cross-agent skill kit for creating consistent photorealistic AI characters"}]]
+1:null
