@@ -22,10 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # Five files under skills/character-md/assets are LFS-tracked. Without
-          # this they check out as ~130 byte pointer files and deploy as broken
-          # images; assemble-site.mjs fails the build if that happens.
-          lfs: true
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:
@@ -41,6 +38,12 @@ jobs:
           BASE_PATH: /${{ github.event.repository.name }}/docs
         run: npm run build:site
 
+      - name: Check landing page assets
+        run: |
+          python3 -m http.server 8791 --bind 127.0.0.1 --directory site &
+          curl --retry 5 --retry-connrefused -fsS http://127.0.0.1:8791/ -o /dev/null
+          node scripts/check-live.mjs http://127.0.0.1:8791/
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
@@ -48,6 +51,8 @@ jobs:
           path: site
 
   deploy:
+    # Branch-based Pages publishes from gh-pages. Reserve Actions deploys for manual runs.
+    if: github.event_name == 'workflow_dispatch'
     needs: build
     runs-on: ubuntu-latest
     environment:
